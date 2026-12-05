@@ -79,11 +79,14 @@ p {
 .util-btn {
   background-color: var(--text-color-primary);
   border-radius: 15px;
-  width: 100%;
   padding: 9px 18px;
   font-family: Manrope;
   font-weight: 600;
   transition: transform 0.2s ease-in-out;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  color: var(--box-color);
 }
 
 .util-btn:hover {
