@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CHutils -- Contador de palabras</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="../css/textCounter.css" />
   </head>
   <body>
     <header class="title">
@@ -16,17 +16,18 @@
       </p>
     </header>
     <main>
-      <textarea></textarea>
+      <label for="text-input">Escribe o pega tu texto</label>
+      <textarea id="text-input" placeholder="Pega o escribe aquí..."></textarea>
       <section class="displays">
         <h2>Resultados</h2>
         <div class="display-grid">
           <article class="display-box">
-            <p>Tu texto tiene <span id="words">0</span> palabras</p>
+            <h3>Palabras</h3>
+            <span id="words">0</span>
           </article>
           <article class="display-box">
-            <p>
-              Tu texto tiene <span id="characters">0</span> letras / caracteres
-            </p>
+            <h3>Caracteres</h3>
+            <span id="characters">0</span>
           </article>
         </div>
       </section>
