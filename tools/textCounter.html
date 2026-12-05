@@ -10,6 +10,27 @@
     <header class="title">
       <a href="../index.html">Regresar a la página principal</a>
       <h1>Contador de palabras</h1>
+      <p>
+        Este es un contador de palabras, escribe o pega tu texto aqui y las
+        contará por tí!
+      </p>
     </header>
+    <main>
+      <textarea></textarea>
+      <section class="displays">
+        <h2>Resultados</h2>
+        <div class="display-grid">
+          <article class="display-box">
+            <p>Tu texto tiene <span id="words">0</span> palabras</p>
+          </article>
+          <article class="display-box">
+            <p>
+              Tu texto tiene <span id="characters">0</span> letras / caracteres
+            </p>
+          </article>
+        </div>
+      </section>
+      <button id="delete-all">Eliminar todo</button>
+    </main>
   </body>
 </html>
