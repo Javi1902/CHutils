@@ -1,14 +1,17 @@
 const textArea = document.querySelector("#text-input");
 const wordsDisplay = document.querySelector("#words");
 const charDisplay = document.querySelector("#characters");
-
-textArea.addEventListener("input", () => {
+const noSpaceCharDisplay = document.querySelector("#characters-no-spaces");
+const deleteBtn = document.querySelector("#delete-all");
+function updateCounters() {
   const texto = textArea.value.trim();
   const characters = textArea.value.length;
+  const noSpaceChar = textArea.value.replace(/\s/g, "").length;
 
   if (texto === "") {
     wordsDisplay.textContent = 0;
     charDisplay.textContent = 0;
+    noSpaceCharDisplay.textContent = 0;
     return;
   }
 
@@ -16,4 +19,11 @@ textArea.addEventListener("input", () => {
 
   wordsDisplay.textContent = palabras.length;
   charDisplay.textContent = characters;
-});
+  noSpaceCharDisplay.textContent = noSpaceChar;
+}
+textArea.addEventListener("input", updateCounters);
+function deleteAll() {
+  textArea.value = "";
+  updateCounters();
+}
+deleteBtn.addEventListener("click", deleteAll);
