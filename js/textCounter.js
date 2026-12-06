@@ -3,6 +3,9 @@ const wordsDisplay = document.querySelector("#words");
 const charDisplay = document.querySelector("#characters");
 const noSpaceCharDisplay = document.querySelector("#characters-no-spaces");
 const deleteBtn = document.querySelector("#delete-all");
+const readingTimeDisplay = document.querySelector("#reading-time");
+const wordsPerMin = 200;
+
 function updateCounters() {
   const texto = textArea.value.trim();
   const characters = textArea.value.length;
@@ -16,12 +19,16 @@ function updateCounters() {
   }
 
   const palabras = texto.split(/\s+/);
+  const readingMins = (palabras.length /= wordsPerMin);
+  console.log(readingMins);
 
   wordsDisplay.textContent = palabras.length;
   charDisplay.textContent = characters;
   noSpaceCharDisplay.textContent = noSpaceChar;
 }
+
 textArea.addEventListener("input", updateCounters);
+
 function deleteAll() {
   textArea.value = "";
   updateCounters();
