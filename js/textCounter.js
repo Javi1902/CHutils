@@ -15,12 +15,19 @@ function updateCounters() {
     wordsDisplay.textContent = 0;
     charDisplay.textContent = 0;
     noSpaceCharDisplay.textContent = 0;
+    readingTimeDisplay.textContent = "0 min";
     return;
   }
 
   const palabras = texto.split(/\s+/);
-  const readingMins = (palabras.length /= wordsPerMin);
-  console.log(readingMins);
+  const readingMins = palabras.length / wordsPerMin;
+
+  if (readingMins < 1) {
+    readingTimeDisplay.textContent = "Menos de 1";
+  } else {
+    const roundedMins = Math.ceil(readingMins);
+    readingTimeDisplay.textContent = `${roundedMins}`;
+  }
 
   wordsDisplay.textContent = palabras.length;
   charDisplay.textContent = characters;
