@@ -10,9 +10,14 @@
   --box-borders: #263a2d;
 }
 
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: var(--font-primary);
   background-color: #080d0a;
+  color: var(--text-color-all);
 }
 
 .title {
