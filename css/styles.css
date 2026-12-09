@@ -73,6 +73,13 @@ p {
   grid-template-columns: 1fr 1fr 1fr;
 }
 
+@media (max-width: 750px) {
+  .utils-grid {
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr;
+  }
+}
+
 .util-box {
   padding: 15px;
   margin: 5px;
