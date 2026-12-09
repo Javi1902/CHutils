@@ -52,6 +52,8 @@
   font-size: 15px;
   min-height: 200px;
   transition: border 300ms ease-in-out;
+  padding: 12px 15px;
+  line-height: 1.6;
 }
 
 .text-editor #text-input::placeholder {
@@ -60,6 +62,8 @@
 
 .text-editor #text-input:focus {
   border: #80d49b 3px solid;
+  border-radius: 7px;
+  outline: none;
 }
 
 @media (max-width: 480px) {
@@ -82,4 +86,69 @@
 
 #delete-all:hover {
   border: #612e2e 2px solid;
+}
+
+.display-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+.display-box {
+  background-color: var(--box-color);
+  border: 1px solid var(--box-borders);
+  border-radius: 10px;
+  padding: 15px 18px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.display-box h3 {
+  text-align: left;
+  margin: 0 0 15px;
+  font-size: 15px;
+  color: var(--text-color-all);
+}
+
+.display-box span {
+  display: block;
+  text-align: center;
+
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+
+  color: var(--text-color-primary);
+}
+
+.display-box p {
+  text-align: center;
+  margin: 3px 0 0;
+  color: var(--text-color-secondary);
+}
+
+@media (max-width: 750px) {
+  .display-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+h2 {
+  font-family: Poppins;
+  color: var(--text-color-primary);
+  margin-left: 5px;
+}
+.icono-delete {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+#delete-all {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
 }
