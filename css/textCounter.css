@@ -27,3 +27,59 @@
   margin-top: 2px;
   font-weight: 400;
 }
+
+.text-editor {
+  background-color: var(--box-color);
+  border: var(--box-borders) 3px solid;
+  padding: 15px;
+  margin: 5px;
+  font-weight: 500;
+  color: #b5c4ba;
+  border-radius: 7px;
+}
+
+.text-editor #text-input {
+  resize: vertical;
+  width: 95%;
+  height: 208px;
+  margin: 15px 0px;
+  background-color: #0e1812;
+  border: #263a2d 3px solid;
+  border-radius: 4px;
+  color: #eaf2ec;
+  max-height: 250px;
+  font-family: Inter;
+  font-size: 15px;
+  min-height: 200px;
+  transition: border 300ms ease-in-out;
+}
+
+.text-editor #text-input::placeholder {
+  color: #aab9af;
+}
+
+.text-editor #text-input:focus {
+  border: #80d49b 3px solid;
+}
+
+@media (max-width: 480px) {
+  .text-editor #text-input {
+    height: 93px;
+  }
+}
+
+#delete-all {
+  border: #4a2323 2px solid;
+  border-radius: 10px;
+  padding: 9px 15px;
+  margin: 2px;
+  background-color: #2b1616;
+  color: #f27474;
+  font-family: var(--font-primary);
+  transition: border 200ms ease-in-out;
+  transform: scale(1);
+}
+
+#delete-all:hover {
+  border: #612e2e 2px solid;
+}
