@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Calculador porcentaje de Chutils" />
     <title>Calculador de porcentajes | CHutils</title>
+    <link rel="stylesheet" href="../css/styles.css" />
     <link rel="stylesheet" href="../css/percentage.css" />
   </head>
   <body>
@@ -37,24 +38,29 @@
         <option value="increase">Aumento</option>
       </select>
 
-      <label for="input">Números y porcentajes a calcular:</label>
+      <label for="amount">Cantidad</label>
       <input
-        id="input"
+        id="amount"
         type="number"
         min="0"
         step="any"
         placeholder="Ingresa tu cantidad..."
       />
+      <label for="percentage">Porcentaje</label>
       <input
-        id="input"
+        id="percentage"
         type="number"
         min="0"
         step="any"
         placeholder="Ingresa tu porcentaje..."
         required
       />
-
+      <section class="result-panel">
+        <h2>Resultado</h2>
+        <output id="result" aria-live="polite"> 0 </output>
+      </section>
       <button type="submit">Calcular</button>
     </form>
+    <script src="../js/percentaje.js"></script>
   </body>
 </html>
