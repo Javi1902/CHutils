@@ -27,5 +27,34 @@
         hasta un descuento y un aumento.
       </p>
     </header>
+
+    <form id="percentage-form">
+      <label for="calc-type"> Tipo de calculo </label>
+
+      <select id="calc-type">
+        <option value="percentage">Porcentaje de una cantidad</option>
+        <option value="discount">Descuento</option>
+        <option value="increase">Aumento</option>
+      </select>
+
+      <label for="input">Números y porcentajes a calcular:</label>
+      <input
+        id="input"
+        type="number"
+        min="0"
+        step="any"
+        placeholder="Ingresa tu cantidad..."
+      />
+      <input
+        id="input"
+        type="number"
+        min="0"
+        step="any"
+        placeholder="Ingresa tu porcentaje..."
+        required
+      />
+
+      <button type="submit">Calcular</button>
+    </form>
   </body>
 </html>
