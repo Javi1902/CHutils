@@ -28,16 +28,18 @@
         hasta un descuento y un aumento.
       </p>
     </header>
-
     <form id="percentage-form">
-      <label for="calc-type"> Tipo de calculo </label>
+      <div class="box-grid">
 
+        <div class="box-selector">
+      <label for="calc-type"> Tipo de calculo </label>
       <select id="calc-type">
         <option value="percentage">Porcentaje de una cantidad</option>
         <option value="discount">Descuento</option>
         <option value="increase">Aumento</option>
       </select>
-
+        </div>
+        <div class="box-selector">
       <label for="amount">Cantidad</label>
       <input
         id="amount"
@@ -46,6 +48,8 @@
         step="any"
         placeholder="Ingresa tu cantidad..."
       />
+        </div>
+<div class="box-selector">
       <label for="percentage">Porcentaje</label>
       <input
         id="percentage"
@@ -55,12 +59,14 @@
         placeholder="Ingresa tu porcentaje..."
         required
       />
+</div>
+    </form>
+    </div>
       <section class="result-panel">
         <h2>Resultado</h2>
         <output id="result" aria-live="polite"> 0 </output>
       </section>
       <button type="submit">Calcular</button>
-    </form>
     <script src="../js/percentaje.js"></script>
   </body>
 </html>
