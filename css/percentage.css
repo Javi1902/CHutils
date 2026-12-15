@@ -29,3 +29,29 @@ label {
   font-weight: 600;
   font-size: 20px;
 }
+
+.box-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+}
+
+.box-selector {
+  padding: 25px 30px;
+  border: white 5px solid;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.box-selector label {
+  display: block;
+  text-align: left;
+}
+
+.box-selector input,
+.box-selector select {
+  width: 100%;
+  min-width: 0;
+}
