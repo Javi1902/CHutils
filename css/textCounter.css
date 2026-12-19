@@ -1,26 +1,3 @@
-.back-link {
-  text-align: left;
-  display: flex;
-  text-decoration: none;
-  color: var(--text-color-secondary);
-  font-size: 13px;
-  background-color: transparent;
-  border: var(--box-borders) 2px solid;
-  font-family: var(--font-primary);
-  width: fit-content;
-  margin-right: auto;
-  align-items: center;
-  gap: 8px;
-  padding: 9px 12px;
-  border-radius: 8px;
-  font-weight: 600;
-}
-
-.back-link svg {
-  flex-shrink: 0;
-  fill: currentColor;
-}
-
 .title > p {
   font-family: var(--font-primary);
   font-size: 15px;
@@ -95,7 +72,7 @@
 }
 .display-box {
   background-color: var(--box-color);
-  border: 1px solid var(--box-borders);
+  border: 3px solid var(--box-borders);
   border-radius: 10px;
   padding: 15px 18px;
 
@@ -111,10 +88,9 @@
 }
 
 .display-box span {
-  display: block;
   text-align: center;
-
-  font-size: 2rem;
+  margin: auto 0;
+  font-size: 3rem;
   font-weight: 700;
   font-family: "Manrope", sans-serif;
 
@@ -131,6 +107,10 @@
   .display-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .display-box span {
+    font-size: 2em;
+  }
 }
 
 h2 {
@@ -139,7 +119,6 @@ h2 {
   margin-left: 5px;
 }
 .icono-delete {
-  display: block;
   width: 18px;
   height: 18px;
   flex-shrink: 0;
