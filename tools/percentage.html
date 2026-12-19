@@ -3,70 +3,90 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Calculador porcentaje de Chutils" />
-    <title>Calculador de porcentajes | CHutils</title>
+
+    <meta
+      name="description"
+      content="Calculadora de porcentajes gratuita y sencilla de CHutils."
+    />
+
+    <title>Calculadora de porcentajes | CHutils</title>
+
     <link rel="stylesheet" href="../css/styles.css" />
     <link rel="stylesheet" href="../css/percentage.css" />
+
+    <script src="../js/percentaje.js" defer></script>
   </head>
+
   <body>
     <header class="title">
       <a class="back-link" href="../index.html">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           viewBox="1 1 18 18"
-          height="18px"
-          width="18px"
-          fill="#e3e3e3"
+          width="18"
+          height="18"
+          fill="currentColor"
+          aria-hidden="true"
         >
           <path d="M8,18L0,10L8,2L9.42,3.42L2.83,10l6.58,6.58L8,18Z" />
         </svg>
-        Regresar a la página principal</a
-      >
-      <h1>Calculador de porcentajes</h1>
-      <p>
-        Este es un contador de porcentajes, ingresa 2 números y puede sacar
-        hasta un descuento y un aumento.
-      </p>
-    </header>
-    <form id="percentage-form">
-      <div class="box-grid">
+        Regresar a la página principal
+      </a>
 
-        <div class="box-selector">
-      <label for="calc-type"> Tipo de calculo </label>
-      <select id="calc-type">
-        <option value="percentage">Porcentaje de una cantidad</option>
-        <option value="discount">Descuento</option>
-        <option value="increase">Aumento</option>
-      </select>
+      <h1>Calculadora de porcentajes</h1>
+
+      <p>Calcula porcentajes, descuentos y aumentos de manera sencilla.</p>
+    </header>
+
+    <main class="percentage-main">
+      <form id="percentage-form">
+        <div class="box-grid">
+          <div class="box-selector">
+            <label for="calc-type">Tipo de cálculo</label>
+
+            <select id="calc-type" name="calculationType">
+              <option value="percentage">Porcentaje</option>
+              <option value="discount">Descuento</option>
+              <option value="increase">Aumento</option>
+            </select>
+          </div>
+
+          <div class="box-selector">
+            <div class="fields-pair">
+              <div class="box-field">
+                <label for="amount">Cantidad</label>
+                <input
+                  id="amount"
+                  name="amount"
+                  type="number"
+                  min="0"
+                  step="any"
+                  placeholder="100"
+                  required
+                />
+              </div>
+
+              <div class="box-field">
+                <label for="percentage">Porcentaje (%)</label>
+                <input
+                  id="percentage"
+                  name="percentage"
+                  type="number"
+                  min="0"
+                  step="any"
+                  placeholder="25"
+                  required
+                />
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="box-selector">
-      <label for="amount">Cantidad</label>
-      <input
-        id="amount"
-        type="number"
-        min="0"
-        step="any"
-        placeholder="Ingresa tu cantidad..."
-      />
-        </div>
-<div class="box-selector">
-      <label for="percentage">Porcentaje</label>
-      <input
-        id="percentage"
-        type="number"
-        min="0"
-        step="any"
-        placeholder="Ingresa tu porcentaje..."
-        required
-      />
-</div>
-    </form>
-    </div>
-      <section class="result-panel">
-        <h2>Resultado</h2>
-        <output id="result" aria-live="polite"> 0 </output>
+      </form>
+
+      <section class="result-panel" aria-labelledby="result-title">
+        <h2 id="result-title">Resultado</h2>
+        <output id="result" aria-live="polite">0</output>
       </section>
-      <button id="calcBtn" type="submit">Calcular</button>
-    <script src="../js/percentaje.js"></script>
+    </main>
   </body>
 </html>
