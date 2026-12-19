@@ -1,34 +1,36 @@
-
-const calctype = document.querySelector("#calc-type"); 
+const form = document.querySelector("#percentage-form");
+const calctype = document.querySelector("#calc-type");
 const cuantInput = document.querySelector("#amount");
 const percInput = document.querySelector("#percentage");
 const resultDisplay = document.querySelector("#result");
-const calcBtn = document.querySelector("#calcBtn");
 
 function calc() {
-    let calcTypeSelected = calctype.value;
-    let amount = parseFloat(cuantInput.value);
-    let percentage = parseFloat(percInput.value);
-    let result;
+  const calcTypeSelected = calctype.value;
+  const amount = parseFloat(cuantInput.value);
+  const percentage = parseFloat(percInput.value);
 
-    if (isNaN(amount) || isNaN(percentage)) {
-        resultDisplay.textContent = "Ingresa valores válidos";
-        return;
-    }
-// calcula segun el option seleccionado y lo pone a display
-    if (calcTypeSelected === "percentage") {
-        result = Math.floor((amount * percentage) / 100);
-    } else if (calcTypeSelected === "discount") {
-        result = Math.floor(amount - (amount * percentage) / 100);
-    } else if (calcTypeSelected === "increase") {
-        result = Math.floor(amount + (amount * percentage) / 100);
-    }
+  if (isNaN(amount) || isNaN(percentage)) {
+    resultDisplay.textContent = "0";
+    return;
+  }
 
-    resultDisplay.textContent = result;
+  let result;
+  if (calcTypeSelected === "percentage") {
+    result = (amount * percentage) / 100;
+  } else if (calcTypeSelected === "discount") {
+    result = amount - (amount * percentage) / 100;
+  } else if (calcTypeSelected === "increase") {
+    result = amount + (amount * percentage) / 100;
+  }
+
+  resultDisplay.textContent = Number(result.toFixed(4));
 }
 
-calcBtn.addEventListener("click", () => {
-    calc();
-    percInput.value = "";
-    cuantInput.value = "";
+cuantInput.addEventListener("input", calc);
+percInput.addEventListener("input", calc);
+calctype.addEventListener("change", calc);
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  calc();
 });
