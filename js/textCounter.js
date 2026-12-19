@@ -15,7 +15,7 @@ function updateCounters() {
     wordsDisplay.textContent = 0;
     charDisplay.textContent = 0;
     noSpaceCharDisplay.textContent = 0;
-    readingTimeDisplay.textContent = "0 min";
+    readingTimeDisplay.textContent = "0";
     return;
   }
 
