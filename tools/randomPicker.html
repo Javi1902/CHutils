@@ -22,14 +22,29 @@
 
     <main>
       <div class="mode-selector">
-        <label for="selectMode">Selecciona un modo de chocolateo</label>
+        <label for="selectMode">Modo de chocolateo:</label>
         <select id="selectMode">
           <option value="regularRandomSelec">Selector regular</option>
           <option value="teamRandomSelec">Selector de encargos</option>
         </select>
       </div>
 
+      <section class="options-panel">
+        <textarea id="optionsInput"></textarea>
+      </section>
 
+      <section class="results-panel">
+        <div class="result-box">
+      <h2>Resultado</h2>
+        <span id="resultDisplay">-</span>
+        </div>
+
+        <div class="historial-box">
+      <h3>Historial</h3>
+          <ol id="historialList">
+          </ol>
+        </div>
+      </section>
     </main>
 
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
