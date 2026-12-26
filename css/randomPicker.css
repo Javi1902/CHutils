@@ -1,0 +1,56 @@
+.mode-view {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Importante: permite ocultar la vista inactiva */
+.mode-view[hidden] {
+  display: none;
+}
+
+.team-inputs,
+.assignment-results,
+.options-panel,
+.results-panel {
+  background-color: var(--box-color);
+  border: 3px solid var(--box-borders);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* Organiza verticalmente los campos */
+.team-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.team-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.options-panel textarea {
+  height: 103px;
+  width: 465px;
+  max-height: 146px;
+  min-height: 103px;
+  resize: vertical;
+  margin-top: 5px;
+}
+
+@media (max-width: 750px) {
+  .mode-view {
+    grid-template-columns: 1fr;
+  }
+}
