@@ -17,37 +17,117 @@
 
       <h1>Selector Aleatorio</h1>
 
-      <p>Selecciona un elemento aleatorio de una lista</p>
+      <p class="small-p">Selecciona un elemento aleatorio de una lista</p>
     </header>
 
-    <main>
-      <div class="mode-selector">
-        <label for="selectMode">Modo de chocolateo:</label>
-        <select id="selectMode">
-          <option value="regularRandomSelec">Selector regular</option>
-          <option value="teamRandomSelec">Selector de encargos</option>
-        </select>
+
+<main class="randomizer-main">
+
+  <div class="mode-selector">
+    <label for="selectMode">Modo de sorteo:</label>
+
+    <select id="selectMode">
+      <option value="picker">Selector regular</option>
+      <option value="team">Selector de encargos</option>
+    </select>
+  </div>
+
+  <!-- MODO INDIVIDUAL -->
+
+  <div id="picker-view" class="mode-view">
+
+    <section class="options-panel">
+      <h2>Tus opciones</h2>
+
+      <label for="optionsInput">
+        Una opción por línea
+      </label>
+
+      <textarea
+        id="optionsInput"
+        placeholder="Escribe tus opciones..."
+      ></textarea>
+
+      <button type="button" id="pickButton">
+        Sortear
+      </button>
+    </section>
+
+    <section class="results-panel">
+
+      <div class="result-box">
+        <h2>Resultado</h2>
+        <span id="resultDisplay">-</span>
       </div>
 
-      <section class="options-panel">
-        <textarea id="optionsInput"></textarea>
-      </section>
+      <div class="historial-box">
+        <h3>Historial</h3>
+        <ol id="historialList"></ol>
+      </div>
 
-      <section class="results-panel">
-        <div class="result-box">
-      <h2>Resultado</h2>
-        <span id="resultDisplay">-</span>
-        </div>
+    </section>
 
-        <div class="historial-box">
-      <h3>Historial</h3>
-          <ol id="historialList">
-          </ol>
-        </div>
-      </section>
-    </main>
+  </div>
+
+  <!-- MODO EQUIPOS -->
+
+  <div id="team-view" class="mode-view" hidden>
+
+    <section class="team-inputs">
+
+      <h2>Preparar reparto</h2>
+
+      <div class="team-field">
+        <label for="participantsInput">
+          Participantes
+        </label>
+
+        <textarea
+          id="participantsInput"
+          placeholder="Una persona por línea..."
+          rows="6"
+        ></textarea>
+      </div>
+
+      <div class="team-field">
+        <label for="tasksInput">
+          Encargos
+        </label>
+
+        <textarea
+          id="tasksInput"
+          placeholder="Un encargo por línea..."
+          rows="6"
+        ></textarea>
+      </div>
+
+      <button type="button" id="assignTasksBtn">
+        Repartir encargos
+      </button>
+
+    </section>
+
+    <section class="assignment-results">
+
+      <h2>Asignaciones</h2>
+
+      <div id="assignmentResults" aria-live="polite">
+        <p>Las asignaciones aparecerán aquí.</p>
+      </div>
+
+      <div id="unassignedPanel" hidden>
+        <h3>Encargos sin asignar</h3>
+        <ul id="unassignedTasks"></ul>
+      </div>
+
+    </section>
+
+  </div>
+
+</main>
 
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="../js/randomPicker.js"
     <script src="../js/main.js"></script>
 </body>
 </html>
